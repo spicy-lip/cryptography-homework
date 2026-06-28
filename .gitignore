@@ -1,0 +1,9 @@
+# 临时文件
+~$*.docx
+
+# Claude 配置
+.claude/
+
+generate_report.py
+# VSCode 配置（如果不想上传的话）
+# .vscode/
